@@ -1,0 +1,64 @@
+/* Small devices Phones */
+@media screen and (max-width:480px) {
+    html{
+        width: 100%;
+        max-width: 100%;
+    }
+   header{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding: 1rem;
+    justify-items: center;
+
+   }
+   h1{
+  text-align: center;
+
+   }
+   .nav{
+    display: none;
+    
+   }
+   
+   .shop-item{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-left: 12%;
+    
+   }
+   footer{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    text-align: center;
+    justify-items: center;
+   }
+}
+
+/*Medium deivices Tablets */
+@media screen and (min-width:481px) and (max-width:955px){
+    
+    .nav  {
+        display: none;
+    }
+    .shop-item{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 1.25rem;
+    }
+    footer{
+      
+        gap: 1rem;
+        text-align: center;
+        justify-items: center;
+    }
+    h1{
+        text-align: center;
+    }
+}
+/*larger devices */
+@media screen and (min-width:956px){
+ body{background-color: white;}
+}
